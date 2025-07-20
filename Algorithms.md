@@ -13,6 +13,7 @@ TEBOS内置了数个加密算法。由不同的加密算法可以将文字加密
 ### 小映射类
 有`Deva-F40b18`和`Deva-F40b38`。
 # 映射历史
+## 普通映射
 `v1.0.1`时的辅音顺序、副标顺序    
 ```
 const consonants = [
@@ -44,4 +45,9 @@ const diacritics = [
         ];
 const separators = ["्"];
 ```
-`v5.0.0`时的分隔符`const separators = ["ृ", "्", "ै"];`
+`v5.0.0`时的分隔符`const separators = ["ृ", "्", "ै"];`    
+## 扩展映射
+扩展映射，即`extended`，用于`Deva-Mb12E`算法。包含 **`Sanskrit Text`** 字体支持渲染的大部分**能竖直方向堆叠的复合辅音天城文叠字，以及看上去较窄的横向复辅音天城文叠字**。如`ट्ट(ṭṭ)=ट(ṭ)+ट(ṭ)`, `द्ब्र(dbr)=द(d)+ब(b)+र(r)`, `ष्ठ्र(ṣṭhr)=ष(ṣ)+ठ(ṭh)+र(r)`等。    
+其他梵文字体可能无法渲染部分叠字，比如`ढ्व(ḍhv)=ढ(ḍh)+व(v)`，不支持渲染的字体如下显示：
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/89f36e09-586c-4c45-a33c-a325f59fd9e3" />
+而 **`Sanskrit Text`** 字体如下显示：<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7a7dac95-7597-4f7e-8d55-7a80c77cf57d" />
