@@ -46,15 +46,13 @@ const diacritics = [
 const separators = ["्"];
 ```
 `v5.0.0`时的分隔符`const separators = ["ृ", "्", "ै"];`    
-## 扩展映射和字体对比
-扩展映射，即`extended`，用于`Deva-Mb12E`算法。包含 **`Sanskrit Text`** 字体支持渲染的大部分**能竖直方向堆叠的复合辅音天城文叠字，以及看上去较窄的横向复辅音天城文叠字**。如`ट्ट(ṭṭ)=ट(ṭ)+ट(ṭ)`, `द्ब्र(dbr)=द(d)+ब(b)+र(r)`, `ष्ठ्र(ṣṭhr)=ष(ṣ)+ठ(ṭh)+र(r)`等。    
+## 扩展映射
+扩展映射，即`extended`，用于`Deva-Mb12E`算法。包含 **`Shobhika`** 字体支持渲染的大部分**能竖直方向堆叠的复合辅音天城文叠字，以及看上去较窄的横向复辅音天城文叠字**。如`ट्ट(ṭṭ)=ट(ṭ)+ट(ṭ)`, `द्ब्र(dbr)=द(d)+ब(b)+र(r)`, `ष्ठ्र(ṣṭhr)=ष(ṣ)+ठ(ṭh)+र(r)`等。    
+### 字形支持
 其他梵文字体可能无法渲染部分叠字，比如`ढ्व(ḍhv)=ढ(ḍh)+व(v)`，不支持渲染的字体如下显示：
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/89f36e09-586c-4c45-a33c-a325f59fd9e3" />
-而 **`Sanskrit Text`** 字体如下显示：<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7a7dac95-7597-4f7e-8d55-7a80c77cf57d" />    
-`v5.1.0`版本的`extended`信息如下：
-<img width="1200" height="291" alt="image" src="https://github.com/user-attachments/assets/632f39ec-fb72-4159-8752-04da55ed03a7" />    
+而 **`Shobhika`** 字体类似如下显示：<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7a7dac95-7597-4f7e-8d55-7a80c77cf57d" />    
+`v6.1.2`版本的`extended`信息如下：
+<img width="683" height="450" alt="image" src="https://github.com/user-attachments/assets/d54456dc-01db-44cb-b946-1bca443f4a85" />    
 您可以看到Microsoft Edge的控制台不支持渲染部分叠字字体。    
-这是用**`Sanskrit Text`** 字体渲染的界面：    
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/364b7740-5ada-40e2-8390-f2301e053e19" />    
-这是用非**`Sanskrit Text`** 字体渲染的界面：     
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7988bd58-2911-46b7-b694-b44201fb1f75" />
+### 
